@@ -1,0 +1,134 @@
+:root {
+    --primary-green: #1b4d3e; /* Hijau Formal Deep Emerald */
+    --accent-green: #2ecc71;  /* Hijau Cerah untuk aksen */
+    --text-dark: #2c3e50;
+    --text-light: #7f8c8d;
+    --bg-gray: #f8f9fa;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #e9ecef;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.cv-card {
+    background: white;
+    width: 100%;
+    max-width: 480px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.cv-header {
+    background-color: var(--primary-green);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.photo-wrapper {
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 15px;
+    border: 4px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cv-header h1 {
+    margin: 10px 0 5px;
+    font-size: 1.6rem;
+    letter-spacing: 0.5px;
+}
+
+.job-title {
+    margin: 0;
+    font-weight: 300;
+    opacity: 0.9;
+    font-size: 1rem;
+}
+
+.cv-body {
+    padding: 30px;
+}
+
+.section-title {
+    font-size: 1.1rem;
+    color: var(--primary-green);
+    border-bottom: 2px solid #eee;
+    padding-bottom: 8px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+p {
+    color: var(--text-dark);
+    line-height: 1.6;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.item {
+    margin-bottom: 15px;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+}
+
+.item-header span {
+    color: var(--text-light);
+}
+
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-badge {
+    background: #f0f4f2;
+    color: var(--primary-green);
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-left: 3px solid var(--accent-green);
+}
+
+.contact-list {
+    display: grid;
+    gap: 10px;
+}
+
+.contact-item {
+    font-size: 0.9rem;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Responsif Mobile */
+@media (max-width: 480px) {
+    body { padding: 0; }
+    .cv-card { border-radius: 0; }
+}
